@@ -1,1 +1,2 @@
 '''Gerenciar produtos'''
+print("")
