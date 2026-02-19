@@ -1,1 +1,2 @@
 '''USER'''
+print("Bem vindo")
